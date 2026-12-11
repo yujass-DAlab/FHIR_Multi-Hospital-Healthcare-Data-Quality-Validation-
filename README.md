@@ -189,6 +189,7 @@ Hospital	Total	Accepted	Rejected	Unresolved	Acceptance rate
 A	4	3	1	0	75%
 B	4	2	1	1	50%
 C	4	2	1	1	50%
+
 Hospital A had the highest acceptance rate in the supplied dataset. Hospitals B and C had lower acceptance rates and each had one unresolved submission.
 
 No deduplication of C001 was performed for this task because the objective was to measure submission volume rather than unique clinical Observations.
@@ -220,6 +221,14 @@ Conditional aggregation and grouping by both hospital and test type were used to
 Acceptance rates were calculated using all submissions within each hospital/test-type group as the denominator.
 
 Corrected results
+| Hospital | Test type | Total submissions | Accepted | Acceptance rate |
+| :--- | :--- | :--- | :--- | :--- |
+| A | CBC | 1 | 1 | 100% |
+| A | Glucose | 3 | 2 | 66.67% |
+| B | CBC | 2 | 1 | 50% |
+| B | Glucose | 2 | 1 | 50% |
+| C | CBC | 2 | 1 | 50% |
+| C | Glucose | 2 | 1 | 50% |
 
 Hospital	Test type	Total submissions	Accepted	Acceptance rate
 A	CBC	1	1	100%
